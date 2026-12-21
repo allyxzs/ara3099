@@ -1,0 +1,21 @@
+# ARA 3099 · 30xx Family Catalog (99 agents) — local-first single-page hub
+# Dependencies (none required, but keep the tree clean)
+node_modules/
+
+# Logs and runtime files
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*~
+
+# Local exports of personal favorites — never commit user data
+*.favorites.json
+exports/
